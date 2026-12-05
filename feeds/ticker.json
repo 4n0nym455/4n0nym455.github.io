@@ -1,0 +1,507 @@
+{
+  "default": [
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "date": "03 Dec 2026"
+    }
+  ],
+  "writeups": [
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "link": "https://ibexlang.org/polars.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "link": "https://rlvrbook.com/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "link": "https://www.catpassword.com",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "link": "https://kidger.site/thoughts/just-know-stuff/",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "link": "https://github.com/eslint/eslint/discussions/21626",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "link": "https://github.com/openai/mcpfs",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "link": "https://github.com/microtun/microtun-boot",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "link": "https://github.com/jiaminres/drop-the-ffn",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "date": "05 Dec 2026"
+    }
+  ],
+  "network-labs": [
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "date": "01 Dec 2026"
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "01 Dec 2026"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "date": "01 Dec 2026"
+    },
+    {
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "date": "30 Nov 2026"
+    },
+    {
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "date": "30 Nov 2026"
+    },
+    {
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "date": "30 Nov 2026"
+    }
+  ],
+  "community": [
+    {
+      "title": "Who’s accountable when AI makes workplace mistakes?",
+      "link": "https://www.cio.com/article/4255028/whos-accountable-when-ai-makes-workplace-mistakes.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "The AI mandate is growing. The CDO paycheck isn’t keeping up",
+      "link": "https://www.cio.com/article/4256317/the-ai-mandate-is-growing-the-cdo-paycheck-isnt-keeping-up.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "AWS European Sovereign Cloud: Architecture, Assurance, and Compliance",
+      "link": "https://www.cio.com/article/4253219/aws-european-sovereign-cloud-architecture-assurance-and-compliance.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Salesforce releases new AI agent infrastructure capabilities",
+      "link": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Should CIOs wait for agentic AI before replacing their ERP?",
+      "link": "https://www.cio.com/article/4255835/should-cios-wait-for-agentic-ai-before-replacing-their-erp.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "IT leaders consider offshore talent to fill skills gap",
+      "link": "https://www.cio.com/article/4254622/it-leaders-consider-offshore-talent-to-fill-skills-gap.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Sovereign AI: Strategic control across your stack",
+      "link": "https://www.cio.com/article/4255828/sovereign-ai-strategic-control-across-your-stack.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "How to avoid becoming a CIO cautionary tale",
+      "link": "https://www.cio.com/article/4249867/how-to-avoid-becoming-a-cio-cautionary-tale.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Rise of the CAIO: Is the CIO facing an existential crisis in 2027?",
+      "link": "https://www.cio.com/article/4255794/rise-of-the-caio-is-the-cio-facing-an-existential-crisis-in-2027.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "The boardroom AI question has changed. Have you?",
+      "link": "https://www.cio.com/article/4255854/the-boardroom-ai-question-has-changed-have-you.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Securing the physical flow of commerce: a retail leader’s resilience imperative",
+      "link": "https://www.cio.com/article/4255961/securing-the-physical-flow-of-commerce-a-retail-leaders-resilience-imperative.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Salesforce, OpenAI partner to deliver ChatGPTforce",
+      "link": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "You can’t govern AI agents you can’t explain",
+      "link": "https://www.cio.com/article/4255906/you-cant-govern-ai-agents-you-cant-explain.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "Enterprise infrastructure doesn’t have a visibility problem. It has a coordination problem.",
+      "link": "https://www.cio.com/article/4255824/enterprise-infrastructure-doesnt-have-a-visibility-problem-it-has-a-coordination-problem.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "AI development life cycle: how to move from pilots to real value",
+      "link": "https://www.cio.com/article/4254639/ai-development-life-cycle-how-to-move-from-pilots-to-real-value.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "Your data platform wasn’t built for AI. Here’s how to fix it",
+      "link": "https://www.cio.com/article/4254627/your-data-platform-wasnt-built-for-ai-heres-how-to-fix-it.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "The product shipped. Who owned the launch?",
+      "link": "https://www.cio.com/article/4255181/the-product-shipped-who-owned-the-launch.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "The era of tokenmaxxing is over. Now comes the hard part",
+      "link": "https://www.cio.com/article/4255168/the-era-of-tokenmaxxing-is-over-now-comes-the-hard-part.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "7 agentic AI pitfalls hiding behind successful pilots",
+      "link": "https://www.cio.com/article/4254556/7-agentic-ai-pitfalls-hiding-behind-successful-pilots.html",
+      "date": "02 Dec 2026"
+    },
+    {
+      "title": "The flaw arrives on Friday. The authority arrives on Monday",
+      "link": "https://www.cio.com/article/4255146/the-flaw-arrives-on-friday-the-authority-arrives-on-monday.html",
+      "date": "02 Dec 2026"
+    }
+  ],
+  "cve": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "05 Dec 2026"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "date": "04 Dec 2026"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "date": "03 Dec 2026"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "date": "03 Dec 2026"
+    }
+  ]
+}
