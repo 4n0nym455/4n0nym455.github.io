@@ -1,0 +1,507 @@
+{
+  "default": [
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "date": "10 Dec 2026"
+    }
+  ],
+  "writeups": [
+    {
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "link": "https://blue-continuum.com/the-invention-of-immortality",
+      "date": "12 Dec 2026"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "link": "https://eraofai.org/",
+      "date": "12 Dec 2026"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "date": "12 Dec 2026"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "link": "https://portablemarkdown.com",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Crush v1.0",
+      "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "link": "https://arxiv.org/abs/2509.24372",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "date": "11 Dec 2026"
+    }
+  ],
+  "network-labs": [
+    {
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "date": "08 Dec 2026"
+    },
+    {
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "date": "08 Dec 2026"
+    },
+    {
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "date": "08 Dec 2026"
+    },
+    {
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+      "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "date": "08 Dec 2026"
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "date": "08 Dec 2026"
+    },
+    {
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "date": "07 Dec 2026"
+    },
+    {
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "date": "07 Dec 2026"
+    },
+    {
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "date": "07 Dec 2026"
+    },
+    {
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "date": "07 Dec 2026"
+    }
+  ],
+  "community": [
+    {
+      "title": "What CIOs need to know about AI safety",
+      "link": "https://www.cio.com/article/4259954/what-cios-need-to-know-about-ai-safety.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "14 reasons to ignore computer science degrees",
+      "link": "https://www.cio.com/article/4258828/14-reasons-to-ignore-computer-science-degrees.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Delivering on AI at DHL",
+      "link": "https://www.cio.com/article/4257527/dhl-the-challenge-of-managing-ai-for-600000-employees-in-160-countries.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "MCP is quietly dismantling data vendor lock-in. Here’s how to tell which servers are real",
+      "link": "https://www.cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "AI strategy: 3 steps to build proprietary intelligence rivals can’t rent",
+      "link": "https://www.cio.com/article/4259355/ai-strategy-3-steps-to-build-proprietary-intelligence-rivals-cant-rent.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Why your AI agent permission model might fail, and how we rebuilt ours twice",
+      "link": "https://www.cio.com/article/4258618/why-your-ai-agent-permission-model-might-fail-and-how-we-rebuilt-ours-twice.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "IT leaders: Skip the AI context layer at your peril",
+      "link": "https://www.cio.com/article/4258822/it-leaders-skip-the-ai-context-layer-at-your-peril.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Who gets blamed for the agent?",
+      "link": "https://www.cio.com/article/4258615/who-gets-blamed-for-the-agent.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "15 hottest AI skills for higher pay",
+      "link": "https://www.cio.com/article/4258425/15-hottest-ai-skills-for-higher-pay.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "AI sleeper agents: The most dangerous AI agent may be the one that works perfectly — until it doesn’t",
+      "link": "https://www.cio.com/article/4258578/ai-sleeper-agents.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+      "link": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "How reusable guardrails can help enterprises deploy AI agents faster",
+      "link": "https://www.cio.com/article/4258733/how-reusable-guardrails-can-help-enterprises-deploy-ai-agents-faster.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "3 decisions CIOs must make before deploying agentic AI",
+      "link": "https://www.cio.com/article/4258708/3-decisions-cios-must-make-before-deploying-agentic-ai.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "Assignment debt: How work allocation shapes IT careers",
+      "link": "https://www.cio.com/article/4258108/assignment-debt-how-work-allocation-shapes-it-careers.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "When the fix becomes the failure, Part 2: An integrity compact for AI-era modernization",
+      "link": "https://www.cio.com/article/4258003/when-the-fix-becomes-the-failure-part-2-an-integrity-compact-for-ai-era-modernization.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "What is an AI harness? An agent’s operating system for the real world",
+      "link": "https://www.cio.com/article/4256204/what-is-an-ai-harness.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "New US CIO appointments, December 2026",
+      "link": "https://www.cio.com/article/230613/new-cio-appointments.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing",
+      "link": "https://www.cio.com/article/4257994/when-the-fix-becomes-the-failure-part-1-aging-systems-ai-generated-code-and-the-forgotten-discipline-of-software-testing.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "MCP carries no safeguards of its own",
+      "link": "https://www.cio.com/article/4257990/mcp-carries-no-safeguards-of-its-own.html",
+      "date": "09 Dec 2026"
+    },
+    {
+      "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
+      "link": "https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html",
+      "date": "09 Dec 2026"
+    }
+  ],
+  "cve": [
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "date": "11 Dec 2026"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "date": "10 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "date": "10 Dec 2026"
+    }
+  ]
+}
