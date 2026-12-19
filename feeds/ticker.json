@@ -1,0 +1,396 @@
+{
+  "default": [
+    {
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "date": "19 Dec 2026"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "19 Dec 2026"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "date": "17 Dec 2026"
+    }
+  ],
+  "writeups": [],
+  "network-labs": [
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "date": "15 Dec 2026"
+    },
+    {
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "date": "15 Dec 2026"
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "date": "15 Dec 2026"
+    },
+    {
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "date": "15 Dec 2026"
+    },
+    {
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "date": "15 Dec 2026"
+    },
+    {
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "date": "14 Dec 2026"
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "date": "14 Dec 2026"
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "date": "14 Dec 2026"
+    }
+  ],
+  "community": [
+    {
+      "title": "The ‘data decision gap’: Today’s data decisions determine tomorrow’s business opportunities",
+      "link": "https://www.cio.com/article/4263269/the-data-decision-gap-todays-data-decisions-determine-tomorrows-business-opportunities.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "When is an AI incident really resolved?",
+      "link": "https://www.cio.com/article/4262685/when-is-an-ai-incident-really-resolved.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "The AI accountability gap: The hidden sustainability cost of missing context",
+      "link": "https://www.cio.com/article/4262668/the-ai-accountability-gap-the-hidden-sustainability-cost-of-missing-context.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "IT leaders have a new AI cost problem: What a token buys",
+      "link": "https://www.cio.com/article/4262195/it-leaders-have-a-new-ai-cost-problem-what-a-token-buys.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Rent the AI. Own the Decisions",
+      "link": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "link": "https://www.cio.com/article/4263009/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Why I stopped hiring IT people for their certifications and degrees",
+      "link": "https://www.cio.com/article/4262591/why-i-stopped-hiring-it-people-for-their-certifications-and-degrees.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Scaling AI agents for the enterprise",
+      "link": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Governing AI agents comes down to these three questions",
+      "link": "https://www.cio.com/article/4262770/governing-ai-agents-comes-down-to-these-three-questions.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Resetting the limits of enterprise IT",
+      "link": "https://www.cio.com/article/4262656/resetting-the-limits-of-enterprise-it.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "The chief strategy officer: The person in the middle",
+      "link": "https://www.cio.com/article/4261830/the-chief-strategy-officer-the-person-in-the-middle.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Before connecting AI to ERP systems, answer these 5 questions",
+      "link": "https://www.cio.com/article/4261801/before-connecting-ai-to-erp-systems-answer-these-5-questions.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Your AI strategy has an accountability problem",
+      "link": "https://www.cio.com/article/4261735/your-ai-strategy-has-an-accountability-problem.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "The AI-native CIO: 5 moves that will define your 2027",
+      "link": "https://www.cio.com/article/4261728/the-ai-native-cio-5-moves-that-will-define-your-2027.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Are you rethinking your AI roadmap often enough?",
+      "link": "https://www.cio.com/article/4261487/are-you-rethinking-your-ai-roadmap-often-enough.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "I could give my engineers better AI coaching. I’m not sure I should",
+      "link": "https://www.cio.com/article/4261718/i-could-give-my-engineers-better-ai-coaching-im-not-sure-i-should.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Redefining transformational leadership for the AI era",
+      "link": "https://www.cio.com/article/4262191/redefining-transformational-leadership-for-the-ai-era.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Moving AI into production requires more than better models",
+      "link": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "AI advantage is architected, not acquired",
+      "link": "https://www.cio.com/article/4262091/ai-advantage-is-architected-not-acquired.html",
+      "date": "16 Dec 2026"
+    },
+    {
+      "title": "Bridging the foundation: Why legacy data is your strongest agentic advantage",
+      "link": "https://www.cio.com/article/4262061/bridging-the-foundation-why-legacy-data-is-your-strongest-agentic-advantage.html",
+      "date": "16 Dec 2026"
+    }
+  ],
+  "cve": [
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "date": "19 Dec 2026"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "date": "19 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "date": "19 Dec 2026"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "date": "18 Dec 2026"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "date": "17 Dec 2026"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "date": "17 Dec 2026"
+    }
+  ]
+}
