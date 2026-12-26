@@ -1,0 +1,472 @@
+{
+  "default": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "date": "23 Dec 2026"
+    }
+  ],
+  "writeups": [
+    {
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "date": "25 Dec 2026"
+    }
+  ],
+  "network-labs": [
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "date": "21 Dec 2026"
+    }
+  ],
+  "community": [
+    {
+      "title": "Making AI intelligence a collective effort",
+      "link": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+      "link": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "What IT leaders should know about open-weight AI models",
+      "link": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Lessons learned when AI-driven layoffs backfire",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "6 IT jobs earning more in 2027",
+      "link": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
+      "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "The AI bill comes due in 2027, and changes everything",
+      "link": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "The AI Change Radar for governing your portfolio and scaling value",
+      "link": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "Why AI has elevated business process management to the C-suite",
+      "link": "https://www.cio.com/article/4264021/why-ai-has-elevated-business-process-management-to-the-c-suite.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "The AI rush is over",
+      "link": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+      "link": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "AI vendor dependence: Why the model is the wrong layer to rely on",
+      "link": "https://www.cio.com/article/4263935/ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rely-on.html",
+      "date": "22 Dec 2026"
+    },
+    {
+      "title": "Third-party access is a first-line cybersecurity priority",
+      "link": "https://www.cio.com/article/4264098/third-party-access-is-a-first-line-cybersecurity-priority.html",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "10 reasons IT teams fail to exceed expectations",
+      "link": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "8 famous AI disasters",
+      "link": "https://www.cio.com/article/190888/5-famous-analytics-and-ai-disasters.html",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "The economic dark matter of the AI-powered enterprise",
+      "link": "https://www.cio.com/article/4263165/the-economic-dark-matter-of-the-ai-powered-enterprise.html",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "Why enterprise AI can’t scale without connecting the front and back office",
+      "link": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
+      "date": "21 Dec 2026"
+    },
+    {
+      "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+      "link": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+      "date": "20 Dec 2026"
+    }
+  ],
+  "cve": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "date": "26 Dec 2026"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "date": "25 Dec 2026"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "date": "24 Dec 2026"
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "date": "23 Dec 2026"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "date": "23 Dec 2026"
+    }
+  ]
+}
